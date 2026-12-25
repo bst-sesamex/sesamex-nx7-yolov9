@@ -1,0 +1,24 @@
+# YOLOV9 conversion assets — upstream checkpoints and exported ONNX
+#
+# The .pt checkpoints and .onnx files below ARE stored in Git so the repo is
+# self-contained: conversion -> compile -> board test can be reproduced from
+# this repository alone. Sizes and SHA256 are listed for verification
+# (checked by tools/verify_assets.py). The ONNX can also be regenerated
+# from the .pt with ../export_onnx_yolo.py.
+#
+# file                                  size        sha256
+# ------------------------------------  ----------  ----------------------------------------------------------------
+pt/yolov9c-seg.pt                       56470235    73c2ac85148fa6fa560ef9933f8931e40d0dbc8f8c7c0a6d165145b6e5713565
+pt/yolov9c.pt                           51794840    876eb84f515d40c34a3b111f8fc1077d3aee59d3a243afd1cc5b77d520f237c7
+pt/yolov9e-seg.pt                       122212466   d7803f5946df2897c1746658bdc46c61c2de1a740ce740804f7099c8abbe660e
+pt/yolov9e.pt                           117521038   0d2270e0c794bdaa059738d32c1781cdec4857b3931d5503e13ae92e8517e7bd
+pt/yolov9m.pt                           40993492    be7ac91362bd81dfa901077706d634e571c1ff7f3886b3aac6a0e97eff2f5440
+pt/yolov9s.pt                           15389259    67731fc88bb6782fbb4f32703a2cac052acd65148b65c9e67161fe13536c2ffc
+pt/yolov9t.pt                           4969803     410e3caca789aa8fec19971c05577616cbb963a416bcd0228171b2dff7f718f7
+onnx/yolov9c-seg.onnx                   111111118   d791599c43c4d60fa4a13d30d3cc048c037bf05fdb8454d7af9cc45ca5b97aed
+onnx/yolov9c.onnx                       101877347   9ed7e2655c681a0cc77b94e02ea8da0d6a1ef1361d4cf9a6d0f2d152ca8da1d5
+onnx/yolov9e-seg.onnx                   239505323   ca66f4cbbe0a4bc4eced25f91fb92963fe4dc52f1e1ee2882dd0f1397b315af1
+onnx/yolov9e.onnx                       230271552   ad295be7fa7d6e6164bc6c7276461addc3aade46cb8afec062f82f73246588ec
+onnx/yolov9m.onnx                       80627162    7245ef7bdc1276cdf11c624dbe73a19edcfa013df83fd58ce2f4628d50b42f26
+onnx/yolov9s.onnx                       29198910    e4c118103991a7000bbd2cf84754f0eca8e4b9e6bb3414e8c6dd7b862bdcb214
+onnx/yolov9t.onnx                       8782193     102633978e5b328da8a58ac8451d0f791c8244f3104858cf159ad1b55c903ff0

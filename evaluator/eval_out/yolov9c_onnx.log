@@ -1,0 +1,8 @@
+100 random images from ../test_data/eval100 (seed=0)
+  [20/100]
+  [40/100]
+  [60/100]
+  [80/100]
+  [100/100]
+raw outputs saved: eval_out/raw_yolov9c_onnx.npz
+score with: eval_yolov9_validate.py --compare <onnx.npz> <this.npz>
