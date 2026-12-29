@@ -21,7 +21,7 @@ if(NOT BSNN_LIB)
     message(FATAL_ERROR "libbsnnrt.so not found. Install bsnnrt 0.13 into /usr/lib.")
 endif()
 # libbsrpc is optional: present on some rootfs (A2000U), absent on others
-# (NX-7100-D032-L ships libbsnnrt 1.5.7 without it). Only link it when found.
+# (NX-7100-D032-M ships libbsnnrt 1.5.7 without it). Only link it when found.
 find_library(BSRPC_LIB NAMES bsrpc HINTS /usr/lib /usr/lib64 /lib NO_DEFAULT_PATH)
 if(NOT BSRPC_LIB)
     find_library(BSRPC_LIB NAMES bsrpc)

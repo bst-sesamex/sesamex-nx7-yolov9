@@ -2,7 +2,7 @@
 
 # sesamex-nx7-yolov9
 
-YOLOv9 object detection, instance segmentation on BST **NX-7100-D032-L**: 7 BSTNNX FP16 packages.
+YOLOv9 object detection, instance segmentation on BST **NX-7100-D032-M**: 7 BSTNNX FP16 packages.
 
 - **Tasks**: object detection (det), instance segmentation (seg)
 - **Upstream**: Ultralytics YOLOv9 (AGPL-3.0)
@@ -20,7 +20,7 @@ All models take 640x640 RGB (letterbox) input, FP16, batch 1.
 
 ## 2. Supported models and board FPS
 
-`bsnn-sampbench` pure inference on the NX-7100-D032-L board, batch 1.
+`bsnn-sampbench` pure inference on the NX-7100-D032-M board, batch 1.
 
 | model | task | FPS |
 |---|---|---:|
@@ -106,7 +106,7 @@ Each compiled package (pybsnn backend) is compared tensor by tensor with the ups
 
 ### object detection
 
-Measured results (NX-7100-D032-L board, 100 images from `test_data/eval100`, 2026-12-19, tensor by tensor):
+Measured results (NX-7100-D032-M board, 100 images from `test_data/eval100`, 2026-12-19, tensor by tensor):
 
 | model | tensors passed | min cosine | max MAE | result |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ Measured results (NX-7100-D032-L board, 100 images from `test_data/eval100`, 202
 
 ### instance segmentation
 
-Measured results (NX-7100-D032-L board, 100 images from `test_data/eval100`, 2026-12-19, tensor by tensor):
+Measured results (NX-7100-D032-M board, 100 images from `test_data/eval100`, 2026-12-19, tensor by tensor):
 
 | model | tensors passed | min cosine | max MAE | result |
 |---|---|---|---|---|

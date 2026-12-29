@@ -1,4 +1,4 @@
-# conversion/ — pt -> onnx -> BSTNNX FP16 (NX-7100-D032-L)
+# conversion/ — pt -> onnx -> BSTNNX FP16 (NX-7100-D032-M)
 
 ## Pipeline
 

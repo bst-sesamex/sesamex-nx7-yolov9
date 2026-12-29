@@ -1,6 +1,6 @@
 schema: 1
 name: sesamex-nx7-yolov9
-chip: NX-7100-D032-L
+chip: NX-7100-D032-M
 bstnnx: bst_ai_tools 2.2.0-a2000l (BSTNNX FP16)
 bsnnrt: 0.13 (board libbsnnrt v1.5.7)
 precision: f16

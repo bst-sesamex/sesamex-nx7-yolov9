@@ -2,7 +2,7 @@
 
 # sesamex-nx7-yolov9
 
-YOLOv9 目标检测、实例分割在 BST **NX-7100-D032-L** 上的部署包，共 7 个 BSTNNX FP16 编译包。
+YOLOv9 目标检测、实例分割在 BST **NX-7100-D032-M** 上的部署包，共 7 个 BSTNNX FP16 编译包。
 
 - **任务**：目标检测（det） / 实例分割（seg）
 - **上游**：Ultralytics YOLOv9（AGPL-3.0）
@@ -20,7 +20,7 @@ YOLOv9 目标检测、实例分割在 BST **NX-7100-D032-L** 上的部署包，�
 
 ## 2. 支持的模型与板端 FPS
 
-NX-7100-D032-L 板端 `bsnn-sampbench` 纯推理，batch 1。
+NX-7100-D032-M 板端 `bsnn-sampbench` 纯推理，batch 1。
 
 | 模型 | 任务 | FPS |
 |---|---|---:|
@@ -106,7 +106,7 @@ bash tools/benchmark_all.sh a2000l 100
 
 ### 目标检测
 
-实测结果（NX-7100-D032-L 实板，`test_data/eval100` 100 张，2026-12-19，逐张量对比）：
+实测结果（NX-7100-D032-M 实板，`test_data/eval100` 100 张，2026-12-19，逐张量对比）：
 
 | 模型 | 通过张量 | 最低余弦相似度 | 最大 MAE | 结果 |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ bash tools/benchmark_all.sh a2000l 100
 
 ### 实例分割
 
-实测结果（NX-7100-D032-L 实板，`test_data/eval100` 100 张，2026-12-19，逐张量对比）：
+实测结果（NX-7100-D032-M 实板，`test_data/eval100` 100 张，2026-12-19，逐张量对比）：
 
 | 模型 | 通过张量 | 最低余弦相似度 | 最大 MAE | 结果 |
 |---|---|---|---|---|

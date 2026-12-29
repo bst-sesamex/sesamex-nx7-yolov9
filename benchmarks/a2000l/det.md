@@ -1,11 +1,11 @@
-# Benchmark — YOLOv9 object detection (NX-7100-D032-L)
+# Benchmark — YOLOv9 object detection (NX-7100-D032-M)
 
 ## Scope
 
 | item | value |
 |---|---|
 | task | object detection (`yolov9{t,s,m,c,e}`) |
-| chip | NX-7100-D032-L EVB S 32G |
+| chip | NX-7100-D032-M EVB S 32G |
 | precision | FP16 (BSTNNX `f16`) |
 | input | 640x640 RGB, batch 1 |
 | metric | FPS, pure BSNN inference (includes submit + wait, excludes pre/post-processing) |
